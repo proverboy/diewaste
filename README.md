@@ -1,3 +1,9 @@
 <div align="center">
 
-<img width="628.2" height="368.1" alt="image" src="https://github.com/user-attachments/assets/5cfefa22-bae5-4ab9-bbd6-13cd90623e3c" />
+![](https://komarev.com/ghpvc/?username=watcherbittese&style=flat-square&color=grey&label=my+bitches)
+###
+<img width="336" height="252" src="https://github.com/user-attachments/assets/5345b192-973d-4bd6-b057-66333a1ceb93" />
+
+###
+
+ㅤㅤ[strawpage](https://hairin.straw.page) ㅤㅤ [pronouns](https://pronouns.cc/@watcherbites) ㅤㅤ [atabook](https://watcherbites.atabook.org/)ㅤㅤ
