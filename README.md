@@ -9,7 +9,7 @@
 <img width="448" height="336" src="https://github.com/user-attachments/assets/5345b192-973d-4bd6-b057-66333a1ceb93" />
 
 ###
-ㅤ***eddie*** *. erinㅤc+h freely*ㅤㅤㅤ [strawpage](https://hairin.straw.page)ㅤㅤ [pronouns](https://pronouns.cc/@watcherbites) 
+***eddie*** *. erinㅤc+h freely*ㅤㅤㅤ [strawpage](https://hairin.straw.page)ㅤ ㅤ [pronouns](https://pronouns.cc/@watcherbites) 
 
 
-*he / him . sign atabook*ㅤㅤㅤㅤㅤㅤ ㅤ[atabook](https://watcherbites.atabook.org/)ㅤㅤ
+ㅤ*he / him . sign atabook*ㅤㅤㅤㅤㅤㅤ ㅤ[atabook](https://watcherbites.atabook.org/)ㅤㅤㅤ ㅤ
